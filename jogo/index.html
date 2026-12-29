@@ -1,0 +1,8 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<title>O jogo da Júlia</title><link rel="stylesheet" href="jogo.css"></head>
+<body><canvas id="tela" aria-label="Jogo: leve a personagem para os lados e pegue os corações"></canvas>
+<section id="inicio" class="carta"><h1 id="titulo"></h1><p>Arraste o dedo para os lados e pegue 10 corações. Cuidado com as nuvens de chuva!</p><button id="jogar">Jogar</button></section>
+<section id="fim" class="carta" hidden><h1>Você conseguiu!</h1><p id="recado"></p><p id="de"></p><button id="denovo">Jogar de novo</button><a href="../#pedido" id="pedir">Quero um jogo desse</a></section>
+<script src="config.js"></script><script src="gente.js"></script><script src="jogo.js"></script></body></html>

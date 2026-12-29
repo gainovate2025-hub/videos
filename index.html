@@ -4,31 +4,42 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; media-src 'self'; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
-<title>Vídeo animado com o nome de quem você ama</title>
-<meta name="description" content="Vídeo animado de aniversário com o nome da pessoa, por R$ 39,90. E vídeo animado para a sua empresa postar, por R$ 250.">
-<meta property="og:title" content="Vídeo animado com o nome de quem você ama">
-<meta property="og:description" content="Aniversário por R$ 39,90. Para empresa, R$ 250.">
-<meta property="og:image" content="aniversario.jpg">
+<title>Vídeos e jogos animados para quem você ama</title>
+<meta name="description" content="Vídeos animados e jogos feitos para a pessoa que você ama, com o nome dela e o seu recado. Aniversário por R$ 25.">
+<meta property="og:title" content="Vídeos e jogos animados para quem você ama">
+<meta property="og:description" content="Com o nome da pessoa e o seu recado. Vídeo de aniversário por R$ 25.">
+<meta property="og:image" content="https://gainovate2025-hub.github.io/videos/aniversario.jpg">
 <link rel="stylesheet" href="estilo.css">
 </head>
 <body>
-<header class="topo"><a class="marca" href="#inicio">Gainovate <span>Vídeos</span></a><a href="#pedido">Fazer pedido</a></header>
+<header class="topo"><a class="marca" href="#inicio">Gainovate <span>Vídeos e Jogos</span></a><a href="#pedido">Fazer pedido</a></header>
 <main id="inicio">
   <section class="capa">
     <div>
-      <h1>Um vídeo animado com o nome de quem você ama</h1>
-      <p class="sub">Os personagens falam o nome da pessoa e leem o seu recado. Chega pronto no seu WhatsApp para mandar no dia.</p>
-      <p class="preco">R$ 39,90 <span>aniversário, entrega em até 1 dia útil</span></p>
+      <h1>Vídeos e jogos animados para quem você ama</h1>
+      <p class="sub">Um vídeo em que os personagens falam o nome da pessoa, ou um jogo em que ela é a personagem. Os dois levam o seu recado.</p>
+      <p class="preco">R$ 25 <span>vídeo de aniversário, entrega em até 1 dia útil</span></p>
       <a class="botao" href="#pedido">Fazer meu pedido</a>
     </div>
     <figure><video controls playsinline preload="none" poster="aniversario.jpg" src="aniversario.mp4"></video><figcaption>Exemplo feito com o nome Júlia</figcaption></figure>
   </section>
 
+  <section class="jogos" id="jogos">
+    <div>
+      <h2>Um jogo em que a pessoa é a personagem</h2>
+      <p>Ela abre o link no celular, joga e, quando ganha, aparece o seu recado. Não precisa instalar nada.</p>
+      <ul><li>Com o nome dela no jogo</li><li>Você escolhe o que ela vai pegar: corações, bolo, bola</li><li>O valor a gente combina no WhatsApp, antes de começar</li></ul>
+      <a class="botao" href="jogo/">Jogar o exemplo</a> <a class="botao claro" href="#pedido" data-tipo="jogo">Pedir um jogo</a>
+    </div>
+    <figure><a href="jogo/"><img src="jogo.jpg" width="390" height="693" alt="Exemplo de jogo: a personagem Júlia pegando corações"></a><figcaption>Exemplo feito com o nome Júlia</figcaption></figure>
+  </section>
+
   <section class="pedido" id="pedido">
     <h2>Monte o seu pedido</h2>
-    <div class="tipos" role="radiogroup" aria-label="Tipo de vídeo">
-      <label><input type="radio" name="tipo" value="aniversario" checked><span><b>Aniversário</b>R$ 39,90</span></label>
-      <label><input type="radio" name="tipo" value="empresa"><span><b>Para empresa</b>R$ 250</span></label>
+    <div class="tipos" role="radiogroup" aria-label="O que você quer pedir">
+      <label><input type="radio" name="tipo" value="aniversario" checked><span><b>Vídeo de aniversário</b>R$ 25</span></label>
+      <label><input type="radio" name="tipo" value="jogo"><span><b>Jogo</b>a combinar</span></label>
+      <label><input type="radio" name="tipo" value="empresa"><span><b>Vídeo para empresa</b>a combinar</span></label>
     </div>
     <form id="f-aniversario" novalidate>
       <label>Nome de quem faz aniversário<input name="nome" maxlength="16" required autocomplete="off" placeholder="Ex.: Júlia"></label>
@@ -38,6 +49,15 @@
       <label>Data do aniversário<input name="data" type="date"></label>
       <fieldset><legend>Cor do vídeo</legend><div class="cores">
         <label><input type="radio" name="cor" value="Roxo" checked><i class="c1"></i>Roxo</label><label><input type="radio" name="cor" value="Azul"><i class="c2"></i>Azul</label><label><input type="radio" name="cor" value="Rosa"><i class="c3"></i>Rosa</label><label><input type="radio" name="cor" value="Verde"><i class="c4"></i>Verde</label></div></fieldset>
+      <p class="erro" aria-live="polite"></p>
+      <button class="botao" type="submit">Enviar pedido no WhatsApp</button>
+    </form>
+    <form id="f-jogo" novalidate hidden>
+      <label>Nome de quem vai jogar<input name="nome" maxlength="16" required autocomplete="off" placeholder="Ex.: Júlia"></label>
+      <label>Como a pessoa é <small>para a personagem parecer com ela</small><input name="jeito" maxlength="80" required autocomplete="off" placeholder="Ex.: cabelo cacheado, usa óculos"></label>
+      <label>O que ela pega no jogo<input name="pega" maxlength="40" autocomplete="off" placeholder="Ex.: corações"></label>
+      <label>Seu recado no final<textarea name="mensagem" maxlength="160" rows="3" required placeholder="Ex.: Cada coração é um motivo pra eu te amar!"></textarea></label>
+      <label>Quem está mandando<input name="de" maxlength="26" required autocomplete="off" placeholder="Ex.: Pedro"></label>
       <p class="erro" aria-live="polite"></p>
       <button class="botao" type="submit">Enviar pedido no WhatsApp</button>
     </form>
@@ -57,7 +77,7 @@
     <div>
       <h2>Para a sua empresa postar</h2>
       <p>Um vídeo curto e vertical, com a fachada, a cor e o nome do seu negócio. Serve para reels, status e anúncio.</p>
-      <ul><li>Você aprova o texto antes de a gente animar</li><li>1 ajuste incluído</li><li>Entrega em até 2 dias úteis depois do texto aprovado</li><li>Metade para começar, metade na entrega</li></ul>
+      <ul><li>Você aprova o texto antes de a gente animar</li><li>1 ajuste incluído</li><li>Entrega em até 2 dias úteis depois do texto aprovado</li><li>O valor a gente combina antes de começar</li></ul>
       <a class="botao claro" href="#pedido" data-tipo="empresa">Pedir para a minha empresa</a>
     </div>
   </section>
@@ -70,7 +90,7 @@
     <details><summary>Dá para usar personagem de desenho famoso?</summary><p>Não. Usamos só os nossos personagens, para não ter problema de direito autoral.</p></details>
   </section>
 </main>
-<footer>Gainovate Vídeos, São Paulo. Pedidos e dúvidas pelo WhatsApp.</footer>
+<footer>Gainovate Vídeos e Jogos, São Paulo. Pedidos e dúvidas pelo WhatsApp.</footer>
 <script src="site.js"></script>
 </body>
 </html>

@@ -3,13 +3,13 @@
 html{scroll-behavior:smooth}body{font:17px/1.55 "Avenir Next",Nunito,"Segoe UI",system-ui,sans-serif;color:var(--tinta);background:var(--papel)}
 a{color:inherit}h1,h2{line-height:1.12;text-wrap:balance;font-weight:800}h1{font-size:clamp(36px,5.4vw,60px);letter-spacing:-.02em}h2{font-size:clamp(28px,3.6vw,38px);letter-spacing:-.01em}
 .topo{display:flex;justify-content:space-between;align-items:center;padding:18px clamp(20px,6vw,80px);background:var(--sol)}.marca{font-weight:800;font-size:20px;text-decoration:none}.marca span{font-weight:500}
-.capa,.empresa{display:grid;gap:clamp(28px,6vw,80px);align-items:center;justify-content:center;padding:clamp(32px,6vw,72px) clamp(20px,6vw,80px)}
-.capa{background:var(--sol);grid-template-columns:minmax(0,600px) minmax(0,300px)}.empresa{background:var(--lilas);grid-template-columns:minmax(0,300px) minmax(0,560px)}
+.capa,.empresa,.jogos{display:grid;gap:clamp(28px,6vw,80px);align-items:center;justify-content:center;padding:clamp(32px,6vw,72px) clamp(20px,6vw,80px)}
+.capa{background:var(--sol);grid-template-columns:minmax(0,600px) minmax(0,300px)}.jogos{grid-template-columns:minmax(0,560px) minmax(0,300px);background:#ffe3ec}.jogos p{margin:16px 0}.jogos ul{padding-left:20px;margin-bottom:26px}.jogos li{margin:6px 0}.jogos img{display:block;width:100%;height:auto;border-radius:22px;border:5px solid var(--tinta)}.jogos .botao{margin:0 8px 10px 0}.botao.claro{background:#fff;color:var(--tinta);box-shadow:inset 0 0 0 2px var(--tinta)}.botao.claro:hover{background:var(--roxo);color:#fff}.empresa{background:var(--lilas);grid-template-columns:minmax(0,300px) minmax(0,560px)}
 .sub{font-size:20px;margin:20px 0;max-width:34em}.preco{font-size:40px;font-weight:800;line-height:1.1;margin:0 0 24px}.preco span{display:block;font-size:16px;font-weight:500;margin-top:6px}
 figure{margin:0}video{display:block;width:100%;aspect-ratio:9/16;border-radius:22px;border:5px solid var(--tinta);background:var(--tinta)}figcaption{font-size:14px;margin-top:10px}
 .botao{display:inline-block;background:var(--tinta);color:#fff;border:0;border-radius:12px;padding:15px 26px;font:inherit;font-weight:700;text-decoration:none;cursor:pointer}.botao:hover{background:var(--roxo)}
 :focus-visible{outline:3px solid var(--roxo);outline-offset:3px}
-.pedido{max-width:640px;margin:0 auto;padding:clamp(48px,7vw,80px) 20px}.tipos{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:24px 0}
+.pedido{max-width:640px;margin:0 auto;padding:clamp(48px,7vw,80px) 20px}.tipos{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:24px 0}
 .tipos input,.cores input{position:absolute;opacity:0}.tipos span{display:block;border:2px solid var(--linha);border-radius:14px;padding:16px;cursor:pointer}.tipos b{display:block;font-size:19px}.tipos :checked+span{border-color:var(--roxo);background:var(--lilas)}.tipos :focus-visible+span{outline:3px solid var(--roxo);outline-offset:2px}
 form{display:grid;gap:18px}form>label{font-weight:700}small{font-weight:500;color:var(--fraco);font-size:14px;margin-left:6px}
 form>label input,textarea{display:block;width:100%;margin-top:6px;padding:13px 14px;font:inherit;font-weight:500;color:inherit;background:#fff;border:2px solid var(--linha);border-radius:12px}textarea{resize:vertical}::placeholder{color:#77708a}[aria-invalid=true]{border-color:#b3261e!important}
@@ -19,5 +19,6 @@ fieldset{border:0;padding:0}legend{font-weight:700;margin-bottom:8px}.cores{disp
 .empresa p{margin:16px 0}.empresa ul{padding-left:20px;margin-bottom:26px}.empresa li{margin:6px 0}
 .duvidas{max-width:640px;margin:0 auto;padding:clamp(48px,7vw,80px) 20px}.duvidas h2{margin-bottom:16px}details{border-bottom:2px solid var(--linha);padding:16px 0}summary{font-weight:700;cursor:pointer}details p{margin-top:10px}
 footer{background:var(--tinta);color:#fff;padding:28px 20px;text-align:center;font-size:15px}
-@media(max-width:760px){.capa,.empresa{grid-template-columns:minmax(0,1fr)}figure{max-width:280px;margin:0 auto;width:100%}.empresa figure{order:2}}
+@media(max-width:760px){.capa,.empresa,.jogos{grid-template-columns:minmax(0,1fr)}figure{max-width:280px;margin:0 auto;width:100%}.empresa figure{order:2}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.topo{gap:14px}.topo a{white-space:nowrap}@media(max-width:420px){.marca{font-size:17px}.topo{font-size:15px}}
